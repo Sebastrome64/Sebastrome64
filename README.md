@@ -1,5 +1,5 @@
 
-# Hi, I'm Sebastián Salazar 👋
+# Hi, I'm Sebastián Salazar 
 
 Systems Engineering and Artificial Intelligence student at Universidad Privada Antenor Orrego (UPAO), Peru.
 
